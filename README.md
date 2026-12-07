@@ -2,7 +2,7 @@
 
 An interactive lesson on the mass-spring oscillator. It teaches three ideas in order: Hooke's law, the period of oscillation, and damping with energy loss. Each lesson has an explanation, a worked example, a hands-on task and a three-question quiz with an explanation for every answer.
 
-**Live site:** https://xlucastr.github.io/spring/
+**Live site:** [https://xlucastr.github.io/spring/](https://xlucastr.github.io/spring/)
 
 ## What you can do
 
