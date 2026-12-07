@@ -40,11 +40,11 @@ Checking the AI's work:
 - The numbers in the lessons were recalculated (1.26 s, 3.14 s, 8.94 kg/s, 37 %, 1.405 s).
 - The simulation was compared with the formulas (test table below).
 
-**My own decisions (write these in your own words before you hand in):**
+**My own decisions**
 
-- TODO: why I chose the spring simulation.
-- TODO: what I asked the AI to change, and what I rejected.
-- TODO: what I tested myself on my own device.
+- **Why I chose the spring.** At first I looked at planetary orbits and fractals, but they felt too hard to explain to someone else. The spring is on the teacher's list and I already know the idea from physics class: pull the mass, let go, it bounces. I wanted a topic I can really explain in front of the class, not only show.
+- **What I asked the AI to change, and what I rejected.** I asked for English text, a trail behind the mass, a sound when I release it, and later for lessons, tasks and quizzes, because the teacher wants the site to teach and not only move. I did not like the first neon design because it looked too much like something an AI makes, so I asked for a calmer style and we ended up with the blueprint look and one accent colour. I also asked for the sound to be off by default and for the page to scroll normally.
+- **What I tested myself.** I opened the page in my computer browser and dragged the mass, moved the three sliders, used Ctrl + scroll and the Zoom buttons, and went through the lessons. I answered some quiz questions wrong on purpose to see the explanations. I also checked one period by hand: for m = 1 kg and k = 20 N/m, T = 2π·√(1/20) = 1.405 s, and the page shows the same value.
 
 ## Tests
 
